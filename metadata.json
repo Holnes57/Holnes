@@ -1,0 +1,8 @@
+{
+  "name": "Holnes — Coaching & Counselling",
+  "description": "Heal. Harmonise. Holistic. Holistic coaching, counselling, and client intake agreement by Holnes (an umbrella company of Story Before Glory).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
